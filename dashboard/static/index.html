@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenari Electronics · Planner</title>
+<link rel="stylesheet" href="/static/style.css?v=planning-outlook">
+<script>try { if (sessionStorage.getItem("kenari.menu") === "hidden") document.documentElement.classList.add("menu-hidden"); } catch (e) {}</script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Main menu">
+    <div class="brand">Kenari Electronics</div>
+    <nav aria-label="Views">
+      <a href="#overview" data-view="overview">Overview</a>
+      <a href="#production" data-view="production">Production</a>
+      <a href="#machines" data-view="machines">Machines</a>
+      <a href="#materials" data-view="materials">Materials</a>
+    </nav>
+  </aside>
+  <div class="workspace">
+    <header class="wshead">
+      <button type="button" class="btn menu-toggle" id="menu-toggle" aria-controls="sidebar" aria-expanded="true">Hide menu</button>
+      <h1 id="page-title">Overview</h1>
+      <span class="day" id="day">Day –</span>
+      <div class="user" id="user"></div>
+    </header>
+    <div id="signin" class="signin" hidden>
+      <form id="signin-form">
+        <label>Name <input name="name" autocomplete="username" required></label>
+        <label>Access token <input name="token" type="password" autocomplete="current-password" required></label>
+        <button type="submit" class="btn primary">Sign in</button>
+        <button type="button" class="btn" id="signin-cancel">Cancel</button>
+        <span id="signin-error" class="err" role="alert"></span>
+      </form>
+    </div>
+    <div id="live" class="sr-only" aria-live="polite"></div>
+    <main id="main"><p class="muted pad">Loading…</p></main>
+  </div>
+</div>
+<script src="/static/app.js?v=protected-dashboard"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+services:
+  factory:
+    build: .
+    ports:
+      - "${SIM_HOST:-0.0.0.0}:${SIM_PORT:-8090}:8090"
+    environment:
+      SCENARIO: "${SCENARIO:-scenarios/practice1.json}"
+      ALLOW_RESET: "${ALLOW_RESET:-1}"
+      MODE: "${MODE:-manual}"
+      DAY_SECONDS: "${DAY_SECONDS:-1800}"
+      SIM_HOST: "0.0.0.0"
+      SIM_PORT: "8090"

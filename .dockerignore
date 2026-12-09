@@ -1,0 +1,5 @@
+.env
+.env.*
+config/users.local
+.venv/
+logs/
